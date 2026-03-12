@@ -1,0 +1,41 @@
+name: Lint Code
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install flake8 pylint
+
+      - name: Run flake8
+        run: |
+          flake8 . --count --show-source --statistics --max-line-length=120 --ignore=E501,W503,E203
+
+      - name: Run pylint
+        run: |
+          pylint --rcfile=pylint.conf --exit-zero **/*.py
+
+      - name: Check for black compatibility
+        if: false  # Optional: Enable when using black formatter
+        run: |
+          pip install black
+          black --check --diff . || echo "Formatting issues found"

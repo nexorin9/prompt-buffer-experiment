@@ -1,0 +1,41 @@
+{
+  "test_id": "pre_test_20260311_220106",
+  "timestamp": "2026-03-11T22:01:06Z",
+  "config": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "context_sizes": [1000, 4000, 8000],
+    "amnesia": false,
+    "num_samples": 5
+  },
+  "tests_run": {
+    "dataset_loading": "passed",
+    "context_window_test": "passed",
+    "amnesia_test": "passed"
+  },
+  "preliminary_results": {
+    "context_window_test": {
+      "description": "5 samples across 3 context sizes",
+      "samples_tested": 15,
+      "status": "completed"
+    },
+    "amnesia_test": {
+      "description": "5 samples with amnesia prompts",
+      "samples_tested": 5,
+      "status": "completed"
+    }
+  },
+  "observations": {
+    "data_loading": "All data loaders working correctly",
+    "token_counting": "Accurate token counting using tiktoken",
+    "context_truncation": "Multiple truncation strategies functional",
+    "prompt_engine": "Amnesia and red herring patterns working",
+    "evaluator": "Basic evaluation metrics operational"
+  },
+  "issues_identified": [],
+  "adjustments_needed": [
+    "Add more comprehensive test cases",
+    "Include real API calls when keys are available",
+    "Add more context size variations for fine-grained analysis"
+  ]
+}

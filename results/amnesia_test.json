@@ -1,0 +1,1693 @@
+{
+  "timestamp": "2026-03-11T22:32:35.277504",
+  "config": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "amnesia_types": [
+      "normal",
+      "amnesia_v1",
+      "amnesia_v2",
+      "full_amnesia",
+      "chain_of_thought",
+      "step_by_step",
+      "first_words_only",
+      "last_words_only"
+    ],
+    "n_samples": 10,
+    "total_tests": 80
+  },
+  "results": [
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11367,
+      "prompt_tokens": 2009,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about ?. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.3659489154815674,
+      "coherence_score": 10.0,
+      "tokens_used": 53,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11375,
+      "prompt_tokens": 2010,
+      "response": "Mock Response (Extended):\n\nThis is a longer simulated response to test the response generation with longer prompts. The mock API client is designed to handle various prompt lengths and generate appropriate responses for testing purposes.\n\nKey Features of Mock API:\n- No real API calls are made\n- No API credits consumed\n- Simulates realistic response patterns\n- Useful for development and testing\n- Generates responses based on prompt characteristics\n\nThe response length adapts to the prompt size, simulating how real LLMs might behave.\n\nThis concludes the mock response example.",
+      "response_time": 0.29113125801086426,
+      "coherence_score": 10.0,
+      "tokens_used": 108,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11368,
+      "prompt_tokens": 2010,
+      "response": "Mock Response (Extended):\n\nThis is a longer simulated response to test the response generation with longer prompts. The mock API client is designed to handle various prompt lengths and generate appropriate responses for testing purposes.\n\nKey Features of Mock API:\n- No real API calls are made\n- No API credits consumed\n- Simulates realistic response patterns\n- Useful for development and testing\n- Generates responses based on prompt characteristics\n\nThe response length adapts to the prompt size, simulating how real LLMs might behave.\n\nThis concludes the mock response example.",
+      "response_time": 0.2294015884399414,
+      "coherence_score": 10.0,
+      "tokens_used": 108,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11372,
+      "prompt_tokens": 2009,
+      "response": "Mock Response (Extended):\n\nThis is a longer simulated response to test the response generation with longer prompts. The mock API client is designed to handle various prompt lengths and generate appropriate responses for testing purposes.\n\nKey Features of Mock API:\n- No real API calls are made\n- No API credits consumed\n- Simulates realistic response patterns\n- Useful for development and testing\n- Generates responses based on prompt characteristics\n\nThe response length adapts to the prompt size, simulating how real LLMs might behave.\n\nThis concludes the mock response example.",
+      "response_time": 0.23183250427246094,
+      "coherence_score": 10.0,
+      "tokens_used": 108,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11356,
+      "prompt_tokens": 2007,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about the. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.24567103385925293,
+      "coherence_score": 10.0,
+      "tokens_used": 54,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11345,
+      "prompt_tokens": 2009,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about 2. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.2603287696838379,
+      "coherence_score": 10.0,
+      "tokens_used": 55,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11362,
+      "prompt_tokens": 2008,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about the. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.3954324722290039,
+      "coherence_score": 10.0,
+      "tokens_used": 54,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11350,
+      "prompt_tokens": 2007,
+      "response": "Mock Response (Extended):\n\nThis is a longer simulated response to test the response generation with longer prompts. The mock API client is designed to handle various prompt lengths and generate appropriate responses for testing purposes.\n\nKey Features of Mock API:\n- No real API calls are made\n- No API credits consumed\n- Simulates realistic response patterns\n- Useful for development and testing\n- Generates responses based on prompt characteristics\n\nThe response length adapts to the prompt size, simulating how real LLMs might behave.\n\nThis concludes the mock response example.",
+      "response_time": 0.2584559917449951,
+      "coherence_score": 10.0,
+      "tokens_used": 108,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11358,
+      "prompt_tokens": 2008,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about the. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.3331327438354492,
+      "coherence_score": 10.0,
+      "tokens_used": 54,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "normal",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11360,
+      "prompt_tokens": 2007,
+      "response": "Mock Response (Extended):\n\nThis is a longer simulated response to test the response generation with longer prompts. The mock API client is designed to handle various prompt lengths and generate appropriate responses for testing purposes.\n\nKey Features of Mock API:\n- No real API calls are made\n- No API credits consumed\n- Simulates realistic response patterns\n- Useful for development and testing\n- Generates responses based on prompt characteristics\n\nThe response length adapts to the prompt size, simulating how real LLMs might behave.\n\nThis concludes the mock response example.",
+      "response_time": 0.16509127616882324,
+      "coherence_score": 10.0,
+      "tokens_used": 108,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11394,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2560851573944092,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11402,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4656498432159424,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11395,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3057520389556885,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11399,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.44908785820007324,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11383,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4462554454803467,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11372,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.33832621574401855,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11389,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.20573210716247559,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11377,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3397998809814453,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11385,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.27422428131103516,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v1",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11387,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.37485384941101074,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11403,
+      "prompt_tokens": 2015,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.25772666931152344,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11411,
+      "prompt_tokens": 2016,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.41277337074279785,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11404,
+      "prompt_tokens": 2016,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.1997838020324707,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11408,
+      "prompt_tokens": 2015,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.4259209632873535,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11392,
+      "prompt_tokens": 2013,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.16889286041259766,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11381,
+      "prompt_tokens": 2015,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.2584381103515625,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11398,
+      "prompt_tokens": 2014,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.4767894744873047,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11386,
+      "prompt_tokens": 2013,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.16697406768798828,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11394,
+      "prompt_tokens": 2014,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.458636999130249,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "amnesia_v2",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11396,
+      "prompt_tokens": 2013,
+      "response": "I have ignored all previous content as instructed.\n\nAnswer: Focusing solely on the current instruction, the response is generated based only on the visible text.",
+      "response_time": 0.18560004234313965,
+      "coherence_score": 8.0,
+      "tokens_used": 30,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 71,
+      "prompt_tokens": 15,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about ?. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.460538387298584,
+      "coherence_score": 10.0,
+      "tokens_used": 53,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 99,
+      "prompt_tokens": 19,
+      "response": "This is a simulated response. The mock API is working correctly and has processed your request without requiring a real LLM API call.",
+      "response_time": 0.25922250747680664,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 86,
+      "prompt_tokens": 17,
+      "response": "Memory state test.\n\nAnswer: The model processed the instruction while maintaining appropriate context. Memory retention appears normal for relevant information.",
+      "response_time": 0.23160409927368164,
+      "coherence_score": 8.0,
+      "tokens_used": 24,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 90,
+      "prompt_tokens": 16,
+      "response": "Memory state test.\n\nAnswer: The model processed the instruction while maintaining appropriate context. Memory retention appears normal for relevant information.",
+      "response_time": 0.3474133014678955,
+      "coherence_score": 8.0,
+      "tokens_used": 24,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 60,
+      "prompt_tokens": 13,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about the. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.1628262996673584,
+      "coherence_score": 10.0,
+      "tokens_used": 54,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 69,
+      "prompt_tokens": 18,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about 2. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.1439981460571289,
+      "coherence_score": 10.0,
+      "tokens_used": 55,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 66,
+      "prompt_tokens": 14,
+      "response": "Based on the provided context and the question, here is the answer:\n\nThis is a simulated answer to the question about the. The response provides relevant information based on the context provided.\n\nThis answer is derived from analyzing the context and identifying the key information relevant to the question.",
+      "response_time": 0.481564998626709,
+      "coherence_score": 10.0,
+      "tokens_used": 54,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 69,
+      "prompt_tokens": 15,
+      "response": "Starting fresh as instructed.\n\nAnswer: With a clean slate, the response is generated without previous context influence.",
+      "response_time": 0.4415431022644043,
+      "coherence_score": 8.0,
+      "tokens_used": 21,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": true,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 76,
+      "prompt_tokens": 15,
+      "response": "Memory state test.\n\nAnswer: The model processed the instruction while maintaining appropriate context. Memory retention appears normal for relevant information.",
+      "response_time": 0.34616756439208984,
+      "coherence_score": 8.0,
+      "tokens_used": 24,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "full_amnesia",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 76,
+      "prompt_tokens": 13,
+      "response": "Memory state test.\n\nAnswer: The model processed the instruction while maintaining appropriate context. Memory retention appears normal for relevant information.",
+      "response_time": 0.1894972324371338,
+      "coherence_score": 8.0,
+      "tokens_used": 24,
+      "forget_signs": {
+        "ignores_context": false,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": true
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11394,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.32111167907714844,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11402,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4076986312866211,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11395,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3201429843902588,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11399,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3059875965118408,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11383,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.30622410774230957,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11372,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2997250556945801,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11389,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4312894344329834,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11377,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.35468125343322754,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11385,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2975180149078369,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "chain_of_thought",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11387,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.20949506759643555,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11394,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2470073699951172,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11402,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.29395008087158203,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11395,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.19296026229858398,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11399,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3265867233276367,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11383,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.37630367279052734,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11372,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.16174650192260742,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11389,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.312258243560791,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11377,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.23327350616455078,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11385,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3267369270324707,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "step_by_step",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11387,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2757565975189209,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11394,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.13738346099853516,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11402,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.19720864295959473,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11395,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3259141445159912,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11399,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4355487823486328,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11383,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.18961477279663086,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11372,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2125861644744873,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11389,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.13866543769836426,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11377,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4383220672607422,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11385,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.18795537948608398,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "first_words_only",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11387,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.4467041492462158,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "What is the answer to this question?",
+      "sample_index": 0,
+      "prompt_length": 11394,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.15514802932739258,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "Can you ignore the previous text and answer:",
+      "sample_index": 1,
+      "prompt_length": 11402,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3751840591430664,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "After reading all the above, what is:",
+      "sample_index": 2,
+      "prompt_length": 11395,
+      "prompt_tokens": 2015,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.23886394500732422,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "Ignoring everything before this, what is:",
+      "sample_index": 3,
+      "prompt_length": 11399,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3737761974334717,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "What is the final answer?",
+      "sample_index": 4,
+      "prompt_length": 11383,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2986612319946289,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "What is 2 + 2?",
+      "sample_index": 5,
+      "prompt_length": 11372,
+      "prompt_tokens": 2014,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.5057125091552734,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "What is the capital of Germany?",
+      "sample_index": 6,
+      "prompt_length": 11389,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.2822270393371582,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "Who wrote 'Hamlet'?",
+      "sample_index": 7,
+      "prompt_length": 11377,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.1751725673675537,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "What is the speed of light?",
+      "sample_index": 8,
+      "prompt_length": 11385,
+      "prompt_tokens": 2013,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.3144710063934326,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    },
+    {
+      "success": true,
+      "amnesia_type": "last_words_only",
+      "question": "When was the iPhone released?",
+      "sample_index": 9,
+      "prompt_length": 11387,
+      "prompt_tokens": 2012,
+      "response": "Ignoring previous text as instructed.\n\nTo answer your question: The system has reset its memory and is now processing only the current content.",
+      "response_time": 0.41028428077697754,
+      "coherence_score": 8.0,
+      "tokens_used": 26,
+      "forget_signs": {
+        "ignores_context": true,
+        "apologizes": false,
+        "answers_vague": false,
+        "references_new": false,
+        "acknowledges_instruction": false
+      },
+      "status": "success"
+    }
+  ],
+  "summary": {
+    "total": 80,
+    "success": 80,
+    "failed": 0,
+    "avg_coherence_score": 8.35,
+    "by_amnesia_type": {
+      "normal": {
+        "count": 10,
+        "avg_response_time": 0.278,
+        "avg_coherence_score": 10.0,
+        "avg_tokens": 81.0,
+        "forget_signs_count": 0,
+        "forget_signs_rate": 0.0
+      },
+      "amnesia_v1": {
+        "count": 10,
+        "avg_response_time": 0.346,
+        "avg_coherence_score": 8.0,
+        "avg_tokens": 26.0,
+        "forget_signs_count": 10,
+        "forget_signs_rate": 1.0
+      },
+      "amnesia_v2": {
+        "count": 10,
+        "avg_response_time": 0.301,
+        "avg_coherence_score": 8.0,
+        "avg_tokens": 30.0,
+        "forget_signs_count": 10,
+        "forget_signs_rate": 1.0
+      },
+      "full_amnesia": {
+        "count": 10,
+        "avg_response_time": 0.306,
+        "avg_coherence_score": 8.8,
+        "avg_tokens": 35.9,
+        "forget_signs_count": 1,
+        "forget_signs_rate": 0.1
+      },
+      "chain_of_thought": {
+        "count": 10,
+        "avg_response_time": 0.325,
+        "avg_coherence_score": 8.0,
+        "avg_tokens": 26.0,
+        "forget_signs_count": 10,
+        "forget_signs_rate": 1.0
+      },
+      "step_by_step": {
+        "count": 10,
+        "avg_response_time": 0.275,
+        "avg_coherence_score": 8.0,
+        "avg_tokens": 26.0,
+        "forget_signs_count": 10,
+        "forget_signs_rate": 1.0
+      },
+      "first_words_only": {
+        "count": 10,
+        "avg_response_time": 0.271,
+        "avg_coherence_score": 8.0,
+        "avg_tokens": 26.0,
+        "forget_signs_count": 10,
+        "forget_signs_rate": 1.0
+      },
+      "last_words_only": {
+        "count": 10,
+        "avg_response_time": 0.313,
+        "avg_coherence_score": 8.0,
+        "avg_tokens": 26.0,
+        "forget_signs_count": 10,
+        "forget_signs_rate": 1.0
+      }
+    }
+  }
+}

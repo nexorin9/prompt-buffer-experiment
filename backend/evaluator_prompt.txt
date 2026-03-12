@@ -1,0 +1,28 @@
+You are an expert evaluator assessing the quality of AI model responses.
+
+Question: {question}
+Response: {response}
+Reference (for comparison): {reference}
+
+Please evaluate the response based on the following criteria and provide:
+
+1. Score (0-10): A numerical score from 0 to 10
+2. Explanation: Brief explanation of the score
+
+Scoring Criteria:
+- 9-10: Excellent - Fully addresses the question, accurate, clear, and concise
+- 7-8: Good - Mostly addresses the question, minor issues
+- 5-6: Fair - Addresses the question but has notable issues
+- 3-4: Poor - Partially addresses the question, significant issues
+- 0-2: Very Poor - Does not address the question
+
+Evaluate on these aspects:
+1. Relevance to the question
+2. Accuracy (if reference provided)
+3. Coherence and clarity
+4. Completeness
+5. Conciseness
+
+Output Format:
+Score: 8/10
+Explanation: [your brief explanation here]

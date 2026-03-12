@@ -1,0 +1,4 @@
+[pydantic-magic]
+# Pydantic 配置
+[tool.pydantic]
+allow_mutation = false

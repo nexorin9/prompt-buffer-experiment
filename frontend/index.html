@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt-Buffer Experiment</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header">
+            <h1>Prompt-Buffer Experiment</h1>
+            <p class="subtitle">探索 LLM 在'忘记'输入后的响应模式</p>
+            <nav class="nav-links">
+                <a href="#" class="nav-link active" data-section="config">配置</a>
+                <a href="#" class="nav-link" data-section="status">状态</a>
+                <a href="#" class="nav-link" data-section="results">结果</a>
+                <a href="#" class="nav-link" data-section="stats">统计</a>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Test Configuration Section -->
+            <section id="config-section" class="config-section active">
+                <div class="card">
+                    <h2>测试配置</h2>
+                    <form id="test-form">
+                        <div class="form-group">
+                            <label for="provider">LLM Provider</label>
+                            <select id="provider" name="provider">
+                                <option value="openai">OpenAI</option>
+                                <option value="anthropic">Anthropic</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="model">Model</label>
+                            <input type="text" id="model" name="model" placeholder="gpt-4o-mini" value="">
+                            <small class="hint">留空使用默认模型</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="context-sizes">Context Sizes (comma-separated)</label>
+                            <input type="text" id="context-sizes" name="context_sizes" placeholder="1000,4000,8000" value="1000,4000,8000">
+                            <small class="hint">例如：1000,4000,8000,16000</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="num-samples">Number of Samples</label>
+                            <input type="number" id="num-samples" name="num_samples" min="1" max="50" value="5">
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label>
+                                <input type="checkbox" id="amnesia" name="amnesia">
+                                Run Amnesia Prompt Test
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" id="start-btn" class="btn btn-primary">开始测试</button>
+                            <button type="button" id="cancel-btn" class="btn btn-secondary" disabled>取消</button>
+                            <div id="status-display" class="status-display"></div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <h2>实时日志</h2>
+                    <div id="log-container" class="log-container">
+                        <div class="log-entry">系统就绪，等待配置...</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Test Status Section -->
+            <section id="status-section" class="status-section">
+                <div class="card">
+                    <h2>当前测试状态</h2>
+                    <div id="status-info" class="status-info">
+                        <div class="status-item">
+                            <span class="label">Test ID:</span>
+                            <span class="value" id="status-test-id">-</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="label">状态:</span>
+                            <span class="value" id="status-value">-</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="label">进度:</span>
+                            <span class="value" id="status-progress">-</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="label">开始时间:</span>
+                            <span class="value" id="status-started">-</span>
+                        </div>
+                    </div>
+                    <div id="progress-bar-container" class="progress-bar-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <span class="progress-text" id="progress-text">0%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results-section" class="results-section">
+                <div class="card">
+                    <h2>测试结果</h2>
+                    <div class="results-actions">
+                        <button class="btn btn-secondary" id="refresh-btn">刷新</button>
+                        <button class="btn btn-secondary" id="export-btn">导出 JSON</button>
+                        <button class="btn btn-danger" id="clear-btn">清除所有</button>
+                    </div>
+                    <div id="results-table-container">
+                        <table class="results-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>类型</th>
+                                    <th>Provider</th>
+                                    <th>时间</th>
+                                    <th>样本数</th>
+                                    <th>状态</th>
+                                    <th>操作</th>
+                                </tr>
+                            </thead>
+                            <tbody id="results-table-body">
+                                <tr>
+                                    <td colspan="7" class="no-data">暂无测试结果</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2> Response Quality vs Context Size</h2>
+                    <div id="quality-chart" class="chart-container"></div>
+                </div>
+            </section>
+
+            <!-- Stats Section -->
+            <section id="stats-section" class="stats-section">
+                <div class="card">
+                    <h2>测试统计</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-value" id="total-tests">0</div>
+                            <div class="stat-label">总测试次数</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="successful-tests">0</div>
+                            <div class="stat-label">成功测试</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="failed-tests">0</div>
+                            <div class="stat-label">失败测试</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value" id="avg-response-time">0.0s</div>
+                            <div class="stat-label">平均响应时间</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h2>AmnesiaTest Results</h2>
+                    <div id="amnesia-chart" class="chart-container"></div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Prompt-Buffer Experiment v1.0.0</p>
+        </footer>
+    </div>
+
+    <script src="/static/main.js"></script>
+</body>
+</html>

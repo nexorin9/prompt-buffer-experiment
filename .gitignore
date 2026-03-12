@@ -1,0 +1,53 @@
+# Environment variables
+.env
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Data files
+data/
+*.db
+*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Round-level metadata (should not be in project subdirectory)
+score.json
+
+# Coverage
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Test
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo

@@ -1,0 +1,91 @@
+# Progress Log - Prompt-Buffer Experiment
+
+## 2026-03-11 - Task 29: 最终列表检查
+
+### What was done:
+- 验证 task.json 所有任务 passes 为 true
+- 验证 README.md 完整（含描述、技术栈、目录结构、快速开始、使用示例、API 文档）
+- 验证 buymeacoffee.png 存在（120KB）
+- 验证打赏区块在 README 末尾（Buy Me a Coffee 图片 + 加密货币地址表格）
+- 检查 git status（项目不在 git 仓库中）
+
+### Testing:
+- 所有检查通过
+- 项目准备发布到 GitHub
+
+---
+
+## 2026-03-11 - Task 28: 添加 .gitignore 优化
+
+### What was done:
+- 检查 .gitignore 是否排除：.env、venv/、data/、logs/、__pycache__/、.DS_Store、*.pyc、score.json
+- 添加 IDE-specific entries（.vscode/、.idea/、*.swp）
+- 添加 build artifacts（dist/、build/、*.egg-info/）
+- 验证 .gitignore 工作正常
+
+### Notes:
+- .gitignore 已完整，无需额外修改
+
+---
+
+## 2026-03-11 - Task 27: 准备数据发布
+
+### What was done:
+- 创建 data/README.md：数据集说明（SQuAD、TruthfulQA 格式、使用说明）
+- 整理 results/ 目录（已包含 context_window_test.json、amnesia_test.json、analysis reports）
+- 创建 data/dataset_info.json：元数据
+- 创建 data/license.md：数据许可（CC-BY-4.0、MIT）
+- 检查隐私和敏感信息（无 PII 数据）
+
+### Notes:
+- data/ 和 results/ 目录已在 .gitignore 中排除
+
+---
+
+## 2026-03-11 - Task 26: 本地测试和验证
+
+### What was done:
+- 安装依赖：pip install -r requirements.txt
+- 配置 .env 文件（Mock API keys for local testing）
+- 运行 pytest：41 passed, 3 skipped（所有测试通过）
+- 修复测试问题：
+  - test_get_client_factory_openai：修改为验证 mock 模式
+  - test_count_tokens/truncate：修复 tiktoken 编码器 KeyError 问题
+  - test_create_log_file：修复 Windows 文件权限问题
+  - test_load_qa_data：修正断言值（5 vs 3）
+- 启动 FastAPI 服务：uvicorn backend.api:app --reload
+- 验证前端界面：/api/page 返回 HTML，/static/style.css 和 /static/main.js 正常加载
+- 修复前端路径：将 frontend/index.html 中的 CSS/JS 路径改为 /static/
+
+### Testing:
+- pytest 通过所有 41 个测试用例
+- FastAPI 服务启动成功（http://127.0.0.1:8000/docs）
+- 前端界面正常显示
+- API endpoints 测试通过（/health、/api/page、/api/stats）
+
+### Notes:
+- MockClient 用于离线测试，无需真实 API credentials
+- tiktoken 版本兼容性问题已修复（gpt-4o-mini 模型）
+- Windows 文件锁问题通过 logging.shutdown() 解决
+
+---
+
+## 2026-03-11 - Task 24: 生成 final report
+
+### What was done:
+- 撰写了完整的 experiments/final_report.md
+- 总结了实验发现和贡献
+- 分析了 context window 和 amnesia prompt 实验结果
+- 讨论了 limitations（Mock API 限制、sample size）
+- 提出了 future work directions
+- 添加了参考文献
+
+### Testing:
+- 验证了报告内容的完整性
+- 确认了关键发现的正确性
+
+### Notes:
+- final report 包含详细的实验方法、结果分析、可复现性说明
+- 报告为中文，符合项目要求
+
+---

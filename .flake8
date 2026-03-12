@@ -1,0 +1,22 @@
+[flake8]
+# Flake8 配置文件
+max-line-length = 100
+max-complexity = 12
+ignore = E203, E266, E501, W503
+exclude =
+    .git,
+    __pycache__,
+    venv,
+    .venv,
+    build,
+    dist,
+    *.pyc,
+    .pytest_cache,
+    tests,
+    data,
+    results,
+    logs
+select = B,C,E,F,W,T4,B9
+per-file-ignores =
+    __init__.py: F401
+    tests/*: F811
